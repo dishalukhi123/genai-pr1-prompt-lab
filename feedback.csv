@@ -1,0 +1,23 @@
+timestamp,rater,technique,tweet,prediction,rating,comment,prompt
+2026-12-10T16:32:15,me,few_shot,@united my flight was delayed 3 hours and nobody told us anything,negative,5,,"Classify the sentiment of the airline tweet as exactly one of: positive, neutral, negative. Reply with only the label.
+
+Tweet: @USAirways glad people can put their coats in the storage area though. It would be super unfortunate to leave those on the floor
+Sentiment: neutral
+
+Tweet: @united of course I did. The bag should be here by now :( #frustrated
+Sentiment: negative
+
+Tweet: @AmericanAir #AATeam thanks for working in very rigorous weather conditions for all
+Sentiment: positive
+
+Tweet: @united not about being on my way or impatience on my part...it's about you being untruthful and not having proper systems in place
+Sentiment: negative
+
+Tweet: @AmericanAir fly my child
+Sentiment: neutral
+
+Tweet: @united :take note of this great example of @JetBlue actually making good for an extremely inconvenient situation. http://t.co/t3Gnk2N7LD
+Sentiment: positive
+
+Tweet: @united my flight was delayed 3 hours and nobody told us anything
+Sentiment:"

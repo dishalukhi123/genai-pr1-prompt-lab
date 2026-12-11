@@ -1,0 +1,6 @@
+technique,accuracy,macro_f1,invalid_pct,avg_tokens,avg_latency_s
+zero_shot,0.0,0.0,100.0,,0.21
+one_shot,0.0,0.0,100.0,,0.18
+few_shot,0.0,0.0,100.0,,0.28
+role_json,0.0,0.0,100.0,,0.16
+chain_of_thought,0.0,0.0,100.0,,0.36
